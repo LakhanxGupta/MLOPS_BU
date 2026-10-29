@@ -12,6 +12,8 @@ Lab practicals for the course. Each practical lives in its own folder.
 | P03 | Choosing a Model Honestly | [`P03_lab/`](P03_lab/) |
 | P04 | From Notebook to Package | [`P04_lab/`](P04_lab/) |
 | P05 | Settings in a File, Bugs Caught by a Robot | [`P05_lab/`](P05_lab/) |
+| P06 | Remembering Every Experiment | [`P06_lab/`](P06_lab/) |
+| P07 | Putting the Model Behind an Address | [`P07_lab/`](P07_lab/) |
 
 **Student:** Lakhan Gupta · S24CSEU0067
 
@@ -24,3 +26,7 @@ Lab practicals for the course. Each practical lives in its own folder.
 **P04 report (PDF):** [`P04_lab/P04_S24CSEU0067.pdf`](P04_lab/P04_S24CSEU0067.pdf) — cell-by-cell outputs, self-check 9/9
 
 **P05 report (PDF):** [`P05_lab/P05_S24CSEU0067.pdf`](P05_lab/P05_S24CSEU0067.pdf) — cell-by-cell outputs, self-check 9/9
+
+**P06 report (PDF):** [`P06_lab/P06_S24CSEU0067.pdf`](P06_lab/P06_S24CSEU0067.pdf) — cell-by-cell outputs, self-check 8/8
+
+**P07 report (PDF):** [`P07_lab/P07_S24CSEU0067.pdf`](P07_lab/P07_S24CSEU0067.pdf) — cell-by-cell outputs, self-check 9/9
